@@ -1,0 +1,23 @@
+# Derleme ciktilari
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Uygulama veri dosyalari (yerel testler)
+notlar.json
+*.bozuk.json
+*.log
