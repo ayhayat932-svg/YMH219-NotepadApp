@@ -169,7 +169,7 @@ dotnet run --project src/NotepadApp -- --veri C:\Temp\deneme.json
 
 ## Geliştirici
 
-- **Ad Soyad:** _(doldurulacak)_
-- **Öğrenci No:** _(doldurulacak)_
+- **Ad Soyad:** Hayat Ay
+- **Öğrenci No:** 250541055
 
 YMH219 Nesne Tabanlı Programlama — Ek Uygulama Ödevi 6
